@@ -1,0 +1,15 @@
+/* Smart Complaint Resolution System - Base styles */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f2f5; color: #1a1a2e; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+header { background: #1a1a2e; color: #fff; padding: 1rem 2rem; display: flex; align-items: center; gap: 1rem; }
+header h1 { font-size: 1.4rem; font-weight: 700; }
+
+/* Priority color coding */
+.priority-high  { color: #dc2626; background: #fee2e2; border: 1px solid #fca5a5; }
+.priority-medium { color: #d97706; background: #fef3c7; border: 1px solid #fcd34d; }
+.priority-low   { color: #16a34a; background: #dcfce7; border: 1px solid #86efac; }
+
+.card { background: #fff; border-radius: 8px; padding: 1.25rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 1rem; }
+.badge { display: inline-block; padding: .2rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 600; }
